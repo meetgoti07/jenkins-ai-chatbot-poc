@@ -1,0 +1,8 @@
+<?jelly escape-by-default='true'?>
+<j:jelly xmlns:j="jelly:core" xmlns:l="/lib/layout" xmlns:st="jelly:stapler">
+  <div class="alert alert-warning">
+    <strong>AI Assistant:</strong> Python 3 is not found on PATH.
+    The AI Assistant plugin requires Python 3 and pip to run the sidecar process.
+    Please install Python 3 and restart Jenkins.
+  </div>
+</j:jelly>

@@ -1,0 +1,11 @@
+<?jelly escape-by-default='true'?>
+<j:jelly xmlns:j="jelly:core" xmlns:l="/lib/layout">
+  <l:layout title="AI Assistant Sidecar Dashboard">
+    <l:main-panel>
+      <h1>AI Assistant Sidecar Dashboard</h1>
+      <iframe src="http://127.0.0.1:${it.port}/dashboard"
+              style="width:100%;height:80vh;border:1px solid #ddd;border-radius:4px;margin-top:12px;"
+              title="Sidecar Dashboard" />
+    </l:main-panel>
+  </l:layout>
+</j:jelly>

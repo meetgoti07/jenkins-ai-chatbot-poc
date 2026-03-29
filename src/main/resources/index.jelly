@@ -1,0 +1,4 @@
+<?jelly escape-by-default='true'?>
+<div>
+    AI-powered workflow assistant for Jenkins. Embeds a chatbot with context-aware diagnostics directly into the Jenkins UI.
+</div>
